@@ -7,7 +7,17 @@ This library offer you a process that is detached from application services. In 
 
 TO use this library you can just install the host process and copy and paste the app services in the plugin folder. When the host service start, it discover all the available app service modules from the plugin folder and initialize and start them.
 
-Usage
+Usage (Windows)
 
-To install the ServiceHost library:
+To install, start and uninstall the ServiceHost library under Windows open a windows command with administrative rights and execute the following commands depending of what you want to do:
+<servicefolder>\EventStore.Tools.ServiceHost install
+<servicefolder>\EventStore.Tools.ServiceHost start
+<servicefolder>\EventStore.Tools.ServiceHost uninstall
+
+Using chocolately
+choco .... <documentation needed>
+
+Usage (Linux)
+
+<documentation needed>
 

@@ -8,14 +8,14 @@ TO use this library you can just install the host process and copy and paste the
 Usage (Windows)
 
 To install, start and uninstall the ServiceHost library under Windows open a windows command with administrative rights and execute the following commands depending of what you want to do:  
-<servicefolder>\EventStore.Tools.ServiceHost install  
-<servicefolder>\EventStore.Tools.ServiceHost start  
-<servicefolder>\EventStore.Tools.ServiceHost uninstall  
+servicefolder\EventStore.Tools.ServiceHost install  
+servicefolder\EventStore.Tools.ServiceHost start  
+servicefolder\EventStore.Tools.ServiceHost uninstall  
 
 Using chocolately  
 choco .... <documentation needed>  
 
 Usage (Linux)  
 
-<documentation needed>  
+documentation needed 
 

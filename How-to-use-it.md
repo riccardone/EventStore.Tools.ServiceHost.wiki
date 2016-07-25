@@ -1,5 +1,3 @@
-Welcome to the EventStore.Tools.ServiceHost wiki!
-
 If you need a process to host one or more application service modules that interact with EventStore this library can be used for that.
 I created this library to host one or more application service modules that interact with EventStore. Following Domain Driven Design principles, I usually create one or more bounded contexts that form the domain model. Each context contains the business logic of the application. In order to handle commands and events I usually create one or more Application Service that coordinates the behaviors exposed by the bounded contexts/aggregates. Those application services are listening for commands or events. 
 

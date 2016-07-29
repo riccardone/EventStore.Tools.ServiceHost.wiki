@@ -18,5 +18,7 @@ choco EventStore-ServiceHost
 To create a Plugin/AppService you can reference in your class library project a nuget package 'EventStore.Tools.PluginModel' containing the interfaces.  
 PM> Install-Package EventStore.Tools.PluginModel 
 
+You can just copy and paste your App-Service/Plugin component (and all the related dll's from the bin folder) in the Service-Host 'Plugins' folder and restart the service.
+
 ...more documentation needed 
 

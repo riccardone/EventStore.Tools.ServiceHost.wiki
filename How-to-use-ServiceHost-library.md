@@ -12,7 +12,7 @@ servicefolder\EventStore.Tools.ServiceHost install
 servicefolder\EventStore.Tools.ServiceHost start  
 servicefolder\EventStore.Tools.ServiceHost uninstall  
 
-Install using chocolately (Windows) 
+Install using chocolately (Windows): 
 choco EventStore-ServiceHost  
  
 To create a Plugin/AppService you can reference in your class library project a nuget package 'EventStore.Tools.PluginModel' containing the interfaces. 
